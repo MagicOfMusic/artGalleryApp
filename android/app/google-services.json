@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "377997804282",
+    "project_id": "art-gallery-app-2d11a",
+    "storage_bucket": "art-gallery-app-2d11a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:377997804282:android:12d68de1ffd5ebf424ff43",
+        "android_client_info": {
+          "package_name": "com.example.art_gallery_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnOFhfvae5AmkTp5kv1Kcw9lauzMzuk_c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
